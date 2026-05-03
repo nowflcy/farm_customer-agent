@@ -1,0 +1,57 @@
+🌾 农产品智能客服系统 - 启动说明
+================================
+
+📦 项目已打包到桌面: farm_customer.zip
+
+🚀 快速启动
+-----------
+1. 解压 farm_customer.zip
+2. 进入项目目录: cd farm_customer
+3. 安装依赖: pip install -r requirements.txt
+4. 运行演示: python main.py --mode demo
+5. 启动Web服务: python web/app.py
+   然后访问 http://localhost:8000
+
+🎯 功能特性
+-----------
+✅ 多Agent协作: 客服Agent → 纠错Agent → 更新Agent
+✅ 农产品Wiki知识库: 红薯、西瓜、玉米、小麦
+✅ 高频问题分析: 自动识别用户关心的问题
+✅ 自动纠错: 检测并纠正回答错误
+✅ 知识库自更新: 根据反馈优化知识库
+✅ Web界面: 友好的交互界面
+
+📁 项目结构
+-----------
+farm_customer/
+├── agents/              # 4个Agent模块
+├── knowledge_base/      # Wiki知识库
+├── data/               # 对话数据生成器
+├── web/                # Web服务
+├── main.py             # 主程序入口
+└── requirements.txt    # 依赖列表
+
+🔧 命令说明
+-----------
+python main.py --mode demo          # 演示模式
+python main.py --mode interactive   # 交互模式
+python main.py --generate-data      # 生成模拟数据
+python web/app.py                   # 启动Web服务
+
+💡 支持的农产品问题类型
+----------------------
+• 种植技术: 播种时间、土壤要求、种植密度、水肥管理
+• 病虫害防治: 常见病害、常见虫害、防治方法
+• 储存方法: 储存条件、储存期限、注意事项
+• 营养价值: 主要成分、热量、功效
+• 选购技巧: 外观判断、品质选择
+• 价格行情: 市场价格、价格走势
+
+📊 系统演示效果
+--------------
+系统会自动展示多Agent协作流程:
+1. 客服Agent生成初步回答
+2. 纠错Agent检查回答准确性
+3. 如有错误，自动纠正并生成修正回答
+4. 更新Agent生成知识库优化建议
+5. 分析Agent统计高频问题和业务洞察
